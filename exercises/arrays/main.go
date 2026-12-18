@@ -7,6 +7,7 @@ func main() {
 	ex2()
 	ex3()
 	ex4()
+	ex5()
 }
 
 func ex1() {
@@ -38,4 +39,11 @@ func ex4() {
 
 func ex5() {
 	fmt.Println("Exercise 5: Assign and update elements")
+	var arr1 [4]int
+	for i:=0; i<4 ; i++ {
+		arr1[i] = i + 1
+	}
+	arr1[2] = 99
+	fmt.Println(arr1)
 }
+
