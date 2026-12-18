@@ -3,26 +3,39 @@ package main
 import "fmt"
 
 func main() {
-	var arr1 [3]int
-	// assigning values manually
-	arr1[0] = 1
-	arr1[1] = 2
-	// arr1[1] = "4" This does not work. it has to be int
- 	arr1[2] = 3
-	fmt.Println(arr1)
-	arr1[2] = 4
-	fmt.Println(arr1)
-	// arr1[3] = 5 This does not work
-	// defining an array with values
-	var arr2 [3]int = [3]int{1,2,3}
-	fmt.Println(arr2)
-	var arr3 [3]int = [...]int{1,2,3}
-	fmt.Println(arr3)
+	ex1()	
+	ex2()
+	ex3()
+	ex4()
+}
 
-	fmt.Println("Operations with Arrays")
-	// arr4 := arr3 +arr2 This is not possible
-	fmt.Println(&arr3)
-	fmt.Println(&arr3[0])
-	fmt.Println(&arr3[1])
-	fmt.Println(&arr3[2])
+func ex1() {
+	fmt.Println("Exercise 1: Zero-value array")
+	var arr1 [5]int
+	fmt.Println(arr1)
+}
+
+func ex2() {
+	fmt.Println("Exercise 2: Explicit array literal")
+	var arr1 [4]string = [...]string{"Go","arrays","are","fixed"}
+	fmt.Println(arr1)
+}
+
+func ex3() {
+	fmt.Println("Exercise 3:  Ellipsis array literal")
+	var arr1 [4]int = [...]int{10,20,30,40}
+	fmt.Println(arr1, len(arr1))
+}
+
+func ex4() {
+	fmt.Println("Exercise 4: Keyed array literal")
+	var arr1 [5]int
+	arr1[0] = 7
+	arr1[2] = 9
+	arr1[4] = 11
+	fmt.Println(arr1)
+}
+
+func ex5() {
+	fmt.Println("Exercise 5: Assign and update elements")
 }
