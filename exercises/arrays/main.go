@@ -17,6 +17,7 @@ func main() {
 	ex12()
 	ex13()
 	ex14()
+	ex15()	
 }
 
 func ex1() {
@@ -149,4 +150,13 @@ func ex14(){
 
 	sq := squares()
 	fmt.Println(sq)
+}
+
+func ex15() {
+	fmt.Println("Exercise 15: Compare arrays with == and !=")
+	a := [4]int{1, 2, 3, 4}
+	b := [4]int{1, 2, 3, 4}
+	c := [4]int{1, 2, 3, 5}
+
+	fmt.Println(a==b, a==c, a!=c)
 }
