@@ -23,6 +23,7 @@ func main() {
 	ex18()
 	ex19()
 	ex20()
+	ex21()
 }
 
 func ex1() {
@@ -237,4 +238,20 @@ func ex20() {
 	b := [3]int{7,8,9}
 	swap(&a, &b)
 
+}
+
+func ex21() {
+	a:= [5]int{1,2,3,4,5}
+	var sum int = 0
+	var min int = a[0]
+	var max int = a[0]
+	for i, v:= range(a) {
+		sum += v
+		if min > a[i] {
+			min = a[i]
+		} else if max < a[i]{
+			max = a[i]
+		}
+	}
+	fmt.Printf("%v %v %v %v \n",sum, min, max, len(a))
 }
