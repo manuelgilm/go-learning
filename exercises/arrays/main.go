@@ -24,6 +24,7 @@ func main() {
 	ex19()
 	ex20()
 	ex21()
+	ex22()
 }
 
 func ex1() {
@@ -255,4 +256,18 @@ func ex21() {
 		}
 	}
 	fmt.Printf("%v %v %v %v \n",sum, min, max, len(a))
+}
+
+func ex22() {
+	fmt.Println("Exercise 22: Reverse an array in place")
+	reverse := func(a *[5]int) {
+		j := len(a)-1
+		for i:=0 ; i < j ; i ++ {
+			a[i], a[j] = a[j], a[i]
+			j -= 1
+		}
+	}
+	var arr [5]int = [5]int{1,2,3,4,5}
+	reverse(&arr)
+	fmt.Println(arr)
 }
