@@ -12,6 +12,7 @@ func main() {
 	ex7()
 	ex8()
 	ex9()
+	ex10()
 }
 
 func ex1() {
@@ -87,4 +88,13 @@ func ex9() {
 //		fmt.Println("False")
 //	}
 	// lenght is part of the type so a != b
+}
+
+func ex10() {
+	const n = 4
+	var a [n]int
+	for i := 0; i<len(a) ; i++ {
+		a[i] = i*i
+	}
+	fmt.Println(a)
 }
