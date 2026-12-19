@@ -1,9 +1,9 @@
-package main 
+package main
 
 import "fmt"
 
 func main() {
-	ex1()	
+	ex1()
 	ex2()
 	ex3()
 	ex4()
@@ -11,6 +11,7 @@ func main() {
 	ex6()
 	ex7()
 	ex8()
+	ex9()
 }
 
 func ex1() {
@@ -72,4 +73,18 @@ func ex8() {
 		sum += v
 	}
 	fmt.Println(sum)
+}
+
+func ex9() {
+	fmt.Println("Exercise 9: Length is part of the type")
+	a := [3]int{1,2,3}
+	b := [4]int{1,2,3,4}
+
+	fmt.Printf("a: %T, b: %T \n", a, b)
+//	if a == b { This is not even possible when a != b (len)
+//		fmt.Println("True")
+//	} else {
+//		fmt.Println("False")
+//	}
+	// lenght is part of the type so a != b
 }
