@@ -19,6 +19,7 @@ func main() {
 	ex14()
 	ex15()	
 	ex16()	
+	ex17()
 }
 
 func ex1() {
@@ -180,4 +181,13 @@ func ex16() {
 	different := firstMatch([4]int{1,2,3,4}, [4]int{1,2,9,4})
 	equal := firstMatch([4]int{1,2,3,4}, [4]int{1,2,3,4}) 
 	fmt.Println(different, equal)
+}
+
+func ex17() {
+	fmt.Println("Exercise 17: Indexing a pointer to an array")
+	a := [3]int{10, 20, 30}
+	p := &a
+	p[0] = 1
+	(*p)[1] = 2
+	fmt.Println(a, len(p), p[2])
 }
