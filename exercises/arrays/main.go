@@ -22,6 +22,7 @@ func main() {
 	ex17()
 	ex18()
 	ex19()
+	ex20()
 }
 
 func ex1() {
@@ -223,6 +224,17 @@ func ex19() {
 
 func ex20() {
 	fmt.Println("Exercise 20: Swap two whole arrays")
-	
+	swap := func(a, b *[3]int) {
+		// mine implementation, it works but adds more code
+		//var aux *[3]int 
+		//aux = a
+		//a = b
+		//b = aux
+		*a, *b = *b, *a
+		fmt.Println(*a, *b)
+	}
+	a := [3]int{1,2,3}
+	b := [3]int{7,8,9}
+	swap(&a, &b)
 
 }
