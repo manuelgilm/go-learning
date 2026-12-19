@@ -15,6 +15,7 @@ func main() {
 	ex10()
 	ex11()
 	ex12()
+	ex13()
 }
 
 func ex1() {
@@ -122,4 +123,15 @@ func ex12() {
 	fmt.Println(arr)
 	// the function modifies a copy of arr, so it does not change (modify)
 	// the "real" arr
+}
+
+func ex13() {
+	fmt.Println("Exercise 13: Mutating through a pointer to an array")
+	modify := func(a *[3]int) {
+		a[0] = 99
+		fmt.Println(a)		
+	}
+	arr := [3]int{1,2,3}
+	modify(&arr)
+	fmt.Println(arr)
 }
