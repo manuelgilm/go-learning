@@ -8,6 +8,8 @@ func main() {
 	ex3()
 	ex4()
 	ex5()
+	ex6()
+	ex7()
 }
 
 func ex1() {
@@ -47,3 +49,16 @@ func ex5() {
 	fmt.Println(arr1)
 }
 
+func ex6() {
+	fmt.Println("Exercise 6: Length, first, and last")
+	a := [6]int{3,1,4,1,5,9}
+	fmt.Println(len(a), a[0], a[len(a)-1])
+}
+
+func ex7() {
+	fmt.Println("Exercise 7: Iterate with a classic for loop")
+	a := [4]string{"zero","one","two","three"}
+	for i:=0; i<len(a); i++ {
+		fmt.Printf("%v: %v \n",i,a[i])
+	}
+}
