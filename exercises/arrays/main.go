@@ -16,6 +16,7 @@ func main() {
 	ex11()
 	ex12()
 	ex13()
+	ex14()
 }
 
 func ex1() {
@@ -134,4 +135,18 @@ func ex13() {
 	arr := [3]int{1,2,3}
 	modify(&arr)
 	fmt.Println(arr)
+}
+
+func ex14(){
+	fmt.Println("Exercise 14: Return an array from a function")
+	squares := func () [5]int {
+		var arr [5]int
+		for i:= 0; i < len(arr); i++ {
+			arr[i] = i*i
+		}
+		return arr
+	}
+
+	sq := squares()
+	fmt.Println(sq)
 }
