@@ -17,8 +17,8 @@ func main() {
 	ex12()
 	ex13()
 	ex14()
-	ex15()	
-	ex16()	
+	ex15()
+	ex16()
 	ex17()
 	ex18()
 	ex19()
@@ -137,7 +137,7 @@ func ex13() {
 	fmt.Println("Exercise 13: Mutating through a pointer to an array")
 	modify := func(a *[3]int) {
 		a[0] = 99
-		fmt.Println(a)		
+		fmt.Println(a)
 	}
 	arr := [3]int{1,2,3}
 	modify(&arr)
@@ -180,10 +180,10 @@ func ex16() {
 				}
 			}
 		}
-		return differ			
+		return differ
 	}
 	different := firstMatch([4]int{1,2,3,4}, [4]int{1,2,9,4})
-	equal := firstMatch([4]int{1,2,3,4}, [4]int{1,2,3,4}) 
+	equal := firstMatch([4]int{1,2,3,4}, [4]int{1,2,3,4})
 	fmt.Println(different, equal)
 }
 
@@ -227,7 +227,7 @@ func ex20() {
 	fmt.Println("Exercise 20: Swap two whole arrays")
 	swap := func(a, b *[3]int) {
 		// mine implementation, it works but adds more code
-		//var aux *[3]int 
+		//var aux *[3]int
 		//aux = a
 		//a = b
 		//b = aux
@@ -242,9 +242,10 @@ func ex20() {
 
 func ex21() {
 	a:= [5]int{1,2,3,4,5}
-	var sum int = 0
-	var min int = a[0]
-	var max int = a[0]
+//	var sum int = 0
+//	var min int = a[0]
+//  var max int = a[0]
+	sum, min, max := 0, a[0], a[0]
 	for i, v:= range(a) {
 		sum += v
 		if min > a[i] {
