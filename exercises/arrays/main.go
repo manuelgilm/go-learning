@@ -13,6 +13,7 @@ func main() {
 	ex8()
 	ex9()
 	ex10()
+	ex11()
 }
 
 func ex1() {
@@ -97,4 +98,13 @@ func ex10() {
 		a[i] = i*i
 	}
 	fmt.Println(a)
+}
+
+func ex11() {
+	fmt.Println("Exercise 11: Copying an array")
+	a:= [3]int{1,2,3}
+	b:=a
+	b[0] = 99
+	fmt.Println("A ", a)
+	fmt.Println("B ", b)
 }
