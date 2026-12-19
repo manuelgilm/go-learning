@@ -18,6 +18,7 @@ func main() {
 	ex13()
 	ex14()
 	ex15()	
+	ex16()	
 }
 
 func ex1() {
@@ -159,4 +160,24 @@ func ex15() {
 	c := [4]int{1, 2, 3, 5}
 
 	fmt.Println(a==b, a==c, a!=c)
+}
+
+func ex16() {
+	fmt.Println("Exercise 16: Find the first mismatch")
+	firstMatch := func(a, b [4]int) int {
+		differ := 0
+		if a == b {
+			differ = -1
+		} else {
+			for i:=0; i <= len(a)-1; i++ {
+				if a[i] != b[i] {
+					differ = i
+				}
+			}
+		}
+		return differ			
+	}
+	different := firstMatch([4]int{1,2,3,4}, [4]int{1,2,9,4})
+	equal := firstMatch([4]int{1,2,3,4}, [4]int{1,2,3,4}) 
+	fmt.Println(different, equal)
 }
