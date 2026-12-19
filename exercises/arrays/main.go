@@ -218,6 +218,11 @@ func ex19() {
 	for _, pair := range(pairs) {
 		counter[pair] +=1
 	}
-
 	fmt.Println(counter[[2]int{1,2}],counter[[2]int{3,4}],counter[[2]int{5,6}])
+}
+
+func ex20() {
+	fmt.Println("Exercise 20: Swap two whole arrays")
+	
+
 }
