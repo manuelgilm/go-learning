@@ -10,6 +10,7 @@ func main() {
 	ex5()
 	ex6()
 	ex7()
+	ex8()
 }
 
 func ex1() {
@@ -61,4 +62,14 @@ func ex7() {
 	for i:=0; i<len(a); i++ {
 		fmt.Printf("%v: %v \n",i,a[i])
 	}
+}
+
+func ex8() {
+	fmt.Println("Exercise 8: Iterate with range")
+	a := [5]int{2,4,6,8,10}
+	sum := 0
+	for _, v := range(a) {
+		sum += v
+	}
+	fmt.Println(sum)
 }
