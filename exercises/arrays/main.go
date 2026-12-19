@@ -21,6 +21,7 @@ func main() {
 	ex16()	
 	ex17()
 	ex18()
+	ex19()
 }
 
 func ex1() {
@@ -208,4 +209,15 @@ func ex18() {
 		arr[i] = 0
 	}
 	fmt.Println("zeroed: ", arr)
+}
+
+func ex19() {
+	fmt.Println("Exercise 19: Array as a map key")
+	pairs := [6][2]int{{1, 2}, {3, 4}, {1, 2}, {5, 6}, {3, 4}, {1, 2}}
+	var counter = make(map[[2]int]int)
+	for _, pair := range(pairs) {
+		counter[pair] +=1
+	}
+
+	fmt.Println(counter[[2]int{1,2}],counter[[2]int{3,4}],counter[[2]int{5,6}])
 }
