@@ -20,6 +20,7 @@ func main() {
 	ex15()	
 	ex16()	
 	ex17()
+	ex18()
 }
 
 func ex1() {
@@ -190,4 +191,21 @@ func ex17() {
 	p[0] = 1
 	(*p)[1] = 2
 	fmt.Println(a, len(p), p[2])
+}
+
+func ex18() {
+	fmt.Println("Exercise 18: The range variable is a copy")
+	zero := func(a [4]int) {
+		for _,v := range(a) {
+			v = 0
+			_ = v // mark as a used
+		}
+		fmt.Println("Caller: ",a)
+	}
+	arr := [4]int{1,2,3,4}
+	zero(arr)
+	for i, _ := range(arr) {
+		arr[i] = 0
+	}
+	fmt.Println("zeroed: ", arr)
 }
