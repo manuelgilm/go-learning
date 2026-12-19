@@ -14,6 +14,7 @@ func main() {
 	ex9()
 	ex10()
 	ex11()
+	ex12()
 }
 
 func ex1() {
@@ -107,4 +108,18 @@ func ex11() {
 	b[0] = 99
 	fmt.Println("A ", a)
 	fmt.Println("B ", b)
+}
+
+func ex12() {
+	fmt.Println("Exercise 12: Passing an array by value")
+
+	modify := func (a [3]int) {
+		a[0] = 99
+		fmt.Println(a)
+	}
+	arr := [3]int{1,2,3}
+	modify(arr)
+	fmt.Println(arr)
+	// the function modifies a copy of arr, so it does not change (modify)
+	// the "real" arr
 }
