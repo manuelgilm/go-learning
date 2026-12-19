@@ -242,6 +242,7 @@ func ex20() {
 }
 
 func ex21() {
+	fmt.Println("Exercise 21: Aggregate stats in one pass")
 	a:= [5]int{1,2,3,4,5}
 //	var sum int = 0
 //	var min int = a[0]
