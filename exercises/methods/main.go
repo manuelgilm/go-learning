@@ -9,4 +9,5 @@ func main() {
 	Ex6()
 	Ex7()
 	Ex8()
+	Ex9()
 }
