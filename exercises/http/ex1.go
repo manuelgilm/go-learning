@@ -8,21 +8,19 @@ import (
 )
 
 func Ex1() {
-	fmt.Println("Exercise 1: Basic Get request")
+	fmt.Println("Exercie 1: Basic Get Request")
 	srv := httptest.NewServer(http.HandlerFunc(func(w http.ResponseWriter, r *http.Request) {
-		w.Write([]byte("Hello"))
+		w.Write([]byte("hello"))
 	}))
-	defer srv.Close()
 	resp, err := http.Get(srv.URL)
 	if err != nil {
 		panic(err)
 	}
+	defer resp.Body.Close()
 	body, err := io.ReadAll(resp.Body)
 	if err != nil {
 		panic(err)
 	}
-	defer resp.Body.Close()
-	fmt.Println(resp.StatusCode, string(body))
-
-	
+	fmt.Println(srv.URL)
+	fmt.Printf("%v %s \n", resp.StatusCode, string(body))
 }
